@@ -1,4 +1,4 @@
-FROM chocobozzz/peertube:v8.3.1-trixie
+FROM chocobozzz/peertube:v8.3.2-trixie
 
 COPY --chmod=755 osc/osc-entrypoint.sh /usr/local/bin/osc-entrypoint.sh
 COPY osc/osc-setup.mjs /app/osc-setup.mjs
