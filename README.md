@@ -1,6 +1,6 @@
 # PeerTube for Eyevinn Open Source Cloud
 
-Container packaging of [PeerTube](https://joinpeertube.org), the federated (ActivityPub) video platform, for one-click deployment in [Eyevinn Open Source Cloud](https://www.osaas.io) (OSC).
+Container packaging of [PeerTube](https://joinpeertube.org), the federated (ActivityPub) video platform, for one-click deployment in [Eyevinn Open Source Cloud](https://www.liivo.ai/) (OSC).
 
 It wraps the official `chocobozzz/peertube` image and adds a small entrypoint that turns OSC-style configuration (`DATABASE_URL`, `REDIS_URL`, `S3_*`, `SMTP_*`) into PeerTube's own `PEERTUBE_*` settings. On startup it also creates the object storage bucket and makes the public video prefixes readable.
 
